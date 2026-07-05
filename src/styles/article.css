@@ -188,6 +188,76 @@
   margin-bottom: 0;
 }
 
+/* Встроенные HTML-примеры в статьях */
+.article-body .html-inline-demo {
+  margin: 0.75rem 0 1.25rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--itu-border);
+  border-radius: var(--itu-radius-sm);
+  background: var(--itu-bg-subtle);
+}
+
+.article-body .html-inline-demo > :first-child {
+  margin-top: 0;
+}
+
+.article-body .html-inline-demo > :last-child {
+  margin-bottom: 0;
+}
+
+.article-body .html-inline-demo__h1,
+.article-body .html-inline-demo__h2,
+.article-body .html-inline-demo__h3,
+.article-body .html-inline-demo__h4,
+.article-body .html-inline-demo__h5,
+.article-body .html-inline-demo__h6 {
+  display: block;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 0.5em 0;
+}
+
+.article-body .html-inline-demo__h1 { font-size: 2em; }
+.article-body .html-inline-demo__h2 { font-size: 1.5em; }
+.article-body .html-inline-demo__h3 { font-size: 1.17em; }
+.article-body .html-inline-demo__h4 { font-size: 1em; }
+.article-body .html-inline-demo__h5 { font-size: 0.83em; }
+.article-body .html-inline-demo__h6 { font-size: 0.67em; }
+
+.article-body .html-inline-demo .box-model-demo { max-width: 300px; }
+.article-body .html-inline-demo .box-model-demo__margin {
+  background: color-mix(in srgb, #f59e0b 30%, var(--itu-bg-subtle));
+  padding: 14px;
+}
+.article-body .html-inline-demo .box-model-demo__border {
+  border: 3px solid #f59e0b;
+  background: color-mix(in srgb, #fbbf24 25%, var(--itu-bg-subtle));
+  padding: 10px;
+}
+.article-body .html-inline-demo .box-model-demo__padding {
+  background: color-mix(in srgb, #22c55e 25%, var(--itu-bg-subtle));
+  padding: 14px;
+}
+.article-body .html-inline-demo .box-model-demo__content {
+  background: var(--itu-bg-elevated);
+  border: 1px dashed var(--itu-border);
+  padding: 12px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+.article-body .html-inline-demo .em-rem-demo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.article-body .html-inline-demo .em-rem-demo__col {
+  flex: 1;
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid var(--itu-border);
+  border-radius: var(--itu-radius-sm);
+}
+
 /* Карточки разделов (замена DocCardList) */
 .portal-card-list {
   margin: 1.25rem 0 1.75rem;
