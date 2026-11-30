@@ -1,4 +1,4 @@
-# kids.spirzen.ru — детский раздел «Вселенная IT»
+# kids.spirzen.ru — детский раздел «Spirzen»
 
 Astro-портал (заготовка). Один repo = один домен (GitHub Pages).
 

@@ -36,7 +36,7 @@ function mountTrainersHub(host) {
   host.className = 'itu-trainers-hub itu-trainers-hub--mounted';
   host.innerHTML = `
     <div class="itu-trainers-hub__card">
-      <h3 class="itu-trainers-hub__title">Тренажёры Вселенной IT</h3>
+      <h3 class="itu-trainers-hub__title">Тренажёры Spirzen</h3>
       <p class="itu-trainers-hub__lead">SQL, терминалы, Git, Docker и другие темы. Выберите категорию и тренажёр.</p>
       <div class="itu-trainers-hub__categories" role="tablist"></div>
       <div class="itu-trainers-hub__trainers"></div>
